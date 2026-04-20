@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: bisque;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: rgb(255, 115, 0);
+            color: rgb(133, 21, 21);
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .portfolio {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .project {
+            background-color: rgb(196, 56, 91);
+            border: 2px solid rgb(255, 115, 0);
+            border-radius: 10px;
+            margin: 10px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .project img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .project h3 {
+            color: rgb(255, 115, 0);
+            margin-top: 10px;
+        }
+        .project p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mon Portfolio</h1>
+    </header>
+    
+    <div class="portfolio">
+        <div class="project">
+            <img  src="data:image/jpeg;base64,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" alt="Projet 1">
+            <h3>Projet 1</h3>
+            <p>Description du projet 1. Ici, vous pouvez ajouter un paragraphe décrivant votre projet en détail.</p>
+        </div>
+        
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200?text=Projet+2" alt="Projet 2">
+            <h3>Projet 2</h3>
+            <p>Description du projet 2. Ici, vous pouvez ajouter un paragraphe décrivant votre projet en détail.</p>
+        </div>
+        
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200?text=Projet+3" alt="Projet 3">
+            <h3>Projet 3</h3>
+            <p>Description du projet 3. Ici, vous pouvez ajouter un paragraphe décrivant votre projet en détail.</p>
+        </div>
+        
+        <div class="project">
+            <img src="https://via.placeholder.com/300x200?text=Projet+4" alt="Projet 4">
+            <h3>Projet 4</h3>
+            <p>Description du projet 4. Ici, vous pouvez ajouter un paragraphe décrivant votre projet en détail.</p>
+        </div>
+    </div>
+</body>
+</html>
